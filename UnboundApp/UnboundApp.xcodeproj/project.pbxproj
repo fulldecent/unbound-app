@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -50,7 +50,6 @@
 		2FC02C412482C1DC00408258 /* MathUtils.c in Sources */ = {isa = PBXBuildFile; fileRef = 2FC02C3F2482C1DC00408258 /* MathUtils.c */; };
 		2FD70AB825A2588A0056ED5E /* FileUtilsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD70AB725A2588A0056ED5E /* FileUtilsTests.swift */; };
 		2FD70ABB25A258920056ED5E /* FileUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F64E3D025A00B7000931A45 /* FileUtils.swift */; };
-		306DE24CB6BC26FEE2D1E93E /* Pods_Unbound.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9FE79A9C318BC57A3185BBD /* Pods_Unbound.framework */; };
 		458AD006CB3407A33D3B47A9 /* AppearancePrefsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 458AD11B406479D2644AA211 /* AppearancePrefsViewController.xib */; };
 		458AD006DA365FCA97D6F3F6 /* temp.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 458AD973DDA0E230AE4E7333 /* temp.jpg */; };
 		458AD00889384A0AE9107BEA /* PIXCustomShareSheetViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 458ADEF55400A22EB408AC57 /* PIXCustomShareSheetViewController.xib */; };
@@ -412,7 +411,7 @@
 		458ADFEB7BE6D4B3622B71B8 /* PIXCustomShareSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 458AD737D5A9975B91B517A7 /* PIXCustomShareSheetViewController.m */; };
 		458ADFEF169BA3EA6E3F72B2 /* PIXVideoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 458AD908CFF0ECDB629551E6 /* PIXVideoViewController.m */; };
 		458ADFF6F106C73E867FDF09 /* GetPathsOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 458AD945555DF37ECBB3554F /* GetPathsOperation.m */; };
-		7F0EA0A71BE22672B51FACED /* Pods_Unbound_UnitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7919CC074EAAD24D84ACEB07 /* Pods_Unbound_UnitTests.framework */; };
+		7DD918CB179EFF1B5BBC7236 /* MASPreferences in Frameworks */ = {isa = PBXBuildFile; productRef = 8951ECC75178836C6B3332EA /* MASPreferences */; };
 		8C14692F1714A5CC009ECCC5 /* QTKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C14692E1714A5CC009ECCC5 /* QTKit.framework */; };
 		8C28605C17308566009A0B35 /* PIXAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1DB2F861167ABE87008AC0F7 /* PIXAppDelegate.m */; };
 		8C28606017308566009A0B35 /* PIXViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D4A1DFF167BEAF200C9A895 /* PIXViewController.m */; };
@@ -432,7 +431,8 @@
 		8CF05AEF17C3097400AB88B5 /* Licences.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8CF05AEE17C3097300AB88B5 /* Licences.txt */; };
 		8CF05AF017C30A2500AB88B5 /* Licences.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8CF05AEE17C3097300AB88B5 /* Licences.txt */; };
 		8CF05AF417C33B7300AB88B5 /* UnboundTrial.entitlements in Resources */ = {isa = PBXBuildFile; fileRef = 8C43CCF017385A9700A4395F /* UnboundTrial.entitlements */; };
-		97700A11C7BE61A247F97CD8 /* Pods_Unbound_Unbound_Trial.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 38F77FC53C9305D97EB7307A /* Pods_Unbound_Unbound_Trial.framework */; };
+		991E59544805BAEA0A4A8487 /* MASPreferences in Frameworks */ = {isa = PBXBuildFile; productRef = FA4B051BC1578E7CD647E824 /* MASPreferences */; };
+		B7AE9A80BD33FAA443C8299B /* MASPreferences in Frameworks */ = {isa = PBXBuildFile; productRef = CCFCD7F6FE29CB9FDA2A8E73 /* MASPreferences */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -490,7 +490,6 @@
 		2FD70AAE25A2586A0056ED5E /* UnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2FD70AB225A2586A0056ED5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		2FD70AB725A2588A0056ED5E /* FileUtilsTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FileUtilsTests.swift; sourceTree = "<group>"; };
-		38F77FC53C9305D97EB7307A /* Pods_Unbound_Unbound_Trial.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Unbound_Unbound_Trial.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		458AD00542DA420882593B32 /* NavigationController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NavigationController.swift; sourceTree = "<group>"; };
 		458AD0064549816BE5C03B3A /* pixite-logo-wide.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pixite-logo-wide.png"; sourceTree = "<group>"; };
 		458AD02AF6B5C2720F53D137 /* PIXPhotoCollectionViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PIXPhotoCollectionViewController.m; sourceTree = "<group>"; };
@@ -734,11 +733,7 @@
 		458ADFF1CD97CD30EF1B2BC0 /* PIXPhotoCollectionViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PIXPhotoCollectionViewController.xib; sourceTree = "<group>"; };
 		458ADFFA74933BC5491504CE /* btn-roundrect-down@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btn-roundrect-down@2x.png"; sourceTree = "<group>"; };
 		458ADFFDF3A1A1BF7EC453CA /* PIXPageViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PIXPageViewController.xib; sourceTree = "<group>"; };
-		4F4FEEE6E8C3DAB1C0EF95A1 /* Pods-Unbound.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound.release.xcconfig"; path = "Target Support Files/Pods-Unbound/Pods-Unbound.release.xcconfig"; sourceTree = "<group>"; };
 		69B49319569756F0A5C47F90 /* LibraryDirectoriesTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LibraryDirectoriesTests.swift; sourceTree = "<group>"; };
-		7919CC074EAAD24D84ACEB07 /* Pods_Unbound_UnitTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Unbound_UnitTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		85DD4423077FA45972947A61 /* Pods-Unbound-Unbound Trial.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound-Unbound Trial.release.xcconfig"; path = "Target Support Files/Pods-Unbound-Unbound Trial/Pods-Unbound-Unbound Trial.release.xcconfig"; sourceTree = "<group>"; };
-		8B5A3111AE5117F32775D55D /* Pods-Unbound.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound.debug.xcconfig"; path = "Target Support Files/Pods-Unbound/Pods-Unbound.debug.xcconfig"; sourceTree = "<group>"; };
 		8C14692E1714A5CC009ECCC5 /* QTKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QTKit.framework; path = System/Library/Frameworks/QTKit.framework; sourceTree = SDKROOT; };
 		8C28611B17308566009A0B35 /* Unbound.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Unbound.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C4313511828399600DB0053 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = "Unbound Trial/Images.xcassets"; sourceTree = "<group>"; };
@@ -750,10 +745,6 @@
 		8CEE1F3C1A083413005A200B /* libLeap.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libLeap.dylib; path = UnboundApp/Leap/libLeap.dylib; sourceTree = "<group>"; };
 		8CF05AEE17C3097300AB88B5 /* Licences.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Licences.txt; sourceTree = "<group>"; };
 		8CFDF7651827123700809018 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
-		99DCCCA8854049D5E0C2D794 /* Pods-Unbound-UnitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound-UnitTests.debug.xcconfig"; path = "Target Support Files/Pods-Unbound-UnitTests/Pods-Unbound-UnitTests.debug.xcconfig"; sourceTree = "<group>"; };
-		C9FE79A9C318BC57A3185BBD /* Pods_Unbound.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Unbound.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		DAE0F9C6121382AA3DE69A17 /* Pods-Unbound-UnitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound-UnitTests.release.xcconfig"; path = "Target Support Files/Pods-Unbound-UnitTests/Pods-Unbound-UnitTests.release.xcconfig"; sourceTree = "<group>"; };
-		F52076581B6BC5F6794BBD97 /* Pods-Unbound-Unbound Trial.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Unbound-Unbound Trial.debug.xcconfig"; path = "Target Support Files/Pods-Unbound-Unbound Trial/Pods-Unbound-Unbound Trial.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -772,7 +763,7 @@
 				1D4A1E2B167D2A4D00C9A895 /* Quartz.framework in Frameworks */,
 				1D4A1E08167C056D00C9A895 /* QuartzCore.framework in Frameworks */,
 				1DB2F84F167ABE87008AC0F7 /* Cocoa.framework in Frameworks */,
-				306DE24CB6BC26FEE2D1E93E /* Pods_Unbound.framework in Frameworks */,
+				7DD918CB179EFF1B5BBC7236 /* MASPreferences in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -780,7 +771,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7F0EA0A71BE22672B51FACED /* Pods_Unbound_UnitTests.framework in Frameworks */,
+				B7AE9A80BD33FAA443C8299B /* MASPreferences in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -798,7 +789,7 @@
 				8C2860AD17308566009A0B35 /* Quartz.framework in Frameworks */,
 				8C2860AE17308566009A0B35 /* QuartzCore.framework in Frameworks */,
 				8C2860AF17308566009A0B35 /* Cocoa.framework in Frameworks */,
-				97700A11C7BE61A247F97CD8 /* Pods_Unbound_Unbound_Trial.framework in Frameworks */,
+				991E59544805BAEA0A4A8487 /* MASPreferences in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -858,7 +849,6 @@
 				1DB2F84B167ABE87008AC0F7 /* Products */,
 				04DF27BB1F7DA73600CDA9F1 /* Recovered References */,
 				458AD543623D03B2E21995ED /* README.md */,
-				438CEA45569AE30A178EA3A2 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -883,9 +873,6 @@
 				8CFDF7651827123700809018 /* MapKit.framework */,
 				1DB2F84E167ABE87008AC0F7 /* Cocoa.framework */,
 				1DB2F850167ABE87008AC0F7 /* Other Frameworks */,
-				C9FE79A9C318BC57A3185BBD /* Pods_Unbound.framework */,
-				38F77FC53C9305D97EB7307A /* Pods_Unbound_Unbound_Trial.framework */,
-				7919CC074EAAD24D84ACEB07 /* Pods_Unbound_UnitTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -946,19 +933,6 @@
 				69B49319569756F0A5C47F90 /* LibraryDirectoriesTests.swift */,
 			);
 			path = UnitTests;
-			sourceTree = "<group>";
-		};
-		438CEA45569AE30A178EA3A2 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				8B5A3111AE5117F32775D55D /* Pods-Unbound.debug.xcconfig */,
-				4F4FEEE6E8C3DAB1C0EF95A1 /* Pods-Unbound.release.xcconfig */,
-				F52076581B6BC5F6794BBD97 /* Pods-Unbound-Unbound Trial.debug.xcconfig */,
-				85DD4423077FA45972947A61 /* Pods-Unbound-Unbound Trial.release.xcconfig */,
-				99DCCCA8854049D5E0C2D794 /* Pods-Unbound-UnitTests.debug.xcconfig */,
-				DAE0F9C6121382AA3DE69A17 /* Pods-Unbound-UnitTests.release.xcconfig */,
-			);
-			path = Pods;
 			sourceTree = "<group>";
 		};
 		458AD109BD2FC957547CBBE6 /* Data */ = {
@@ -1409,19 +1383,20 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1DB2F868167ABE87008AC0F7 /* Build configuration list for PBXNativeTarget "Unbound" */;
 			buildPhases = (
-				BECA23346C5A3BB828EA9741 /* [CP] Check Pods Manifest.lock */,
 				2F67063A258398C000487B31 /* ShellScript */,
 				1DB2F846167ABE87008AC0F7 /* Sources */,
 				8C53DFF316FB7DF4008EF8B1 /* Copy Frameworks */,
 				1DB2F847167ABE87008AC0F7 /* Frameworks */,
 				1DB2F848167ABE87008AC0F7 /* Resources */,
-				AC5646B920F573802CFD70B8 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = Unbound;
+			packageProductDependencies = (
+				8951ECC75178836C6B3332EA /* MASPreferences */,
+			);
 			productName = UnboundApp;
 			productReference = 1DB2F84A167ABE87008AC0F7 /* Unbound.app */;
 			productType = "com.apple.product-type.application";
@@ -1430,17 +1405,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2FD70AB525A2586A0056ED5E /* Build configuration list for PBXNativeTarget "UnitTests" */;
 			buildPhases = (
-				34F64A686E8F56076DE5020A /* [CP] Check Pods Manifest.lock */,
 				2FD70AAA25A2586A0056ED5E /* Sources */,
 				2FD70AAB25A2586A0056ED5E /* Frameworks */,
 				2FD70AAC25A2586A0056ED5E /* Resources */,
-				2DECEF3173C30EAC1557952A /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = UnitTests;
+			packageProductDependencies = (
+				CCFCD7F6FE29CB9FDA2A8E73 /* MASPreferences */,
+			);
 			productName = UnitTests;
 			productReference = 2FD70AAE25A2586A0056ED5E /* UnitTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -1449,18 +1425,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8C28611817308566009A0B35 /* Build configuration list for PBXNativeTarget "Unbound Trial" */;
 			buildPhases = (
-				78DF033F809008C6B9B5C01B /* [CP] Check Pods Manifest.lock */,
 				8C28605A17308566009A0B35 /* Sources */,
 				8C2860A617308566009A0B35 /* Copy Frameworks */,
 				8C2860A917308566009A0B35 /* Frameworks */,
 				8C2860B317308566009A0B35 /* Resources */,
-				996D63A47B749994E66D20C1 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = "Unbound Trial";
+			packageProductDependencies = (
+				FA4B051BC1578E7CD647E824 /* MASPreferences */,
+			);
 			productName = UnboundApp;
 			productReference = 8C28611B17308566009A0B35 /* Unbound.app */;
 			productType = "com.apple.product-type.application";
@@ -1477,7 +1454,6 @@
 				ORGANIZATIONNAME = "Pixite Apps LLC";
 				TargetAttributes = {
 					1DB2F849167ABE87008AC0F7 = {
-						DevelopmentTeam = GCQM9R5G83;
 						LastSwiftMigration = 1130;
 						SystemCapabilities = {
 							com.apple.InAppPurchase = {
@@ -1523,6 +1499,9 @@
 				en,
 			);
 			mainGroup = 1DB2F83F167ABE87008AC0F7;
+			packageReferences = (
+				C428F4E2F1BEC3968E1BD71A /* XCLocalSwiftPackageReference "MASPreferences" */,
+			);
 			productRefGroup = 1DB2F84B167ABE87008AC0F7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -1776,24 +1755,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		2DECEF3173C30EAC1557952A /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Unbound-UnitTests/Pods-Unbound-UnitTests-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/MASPreferences/MASPreferences.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MASPreferences.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Unbound-UnitTests/Pods-Unbound-UnitTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		2F67063A258398C000487B31 /* ShellScript */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -1806,112 +1767,11 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
+				"$(DERIVED_FILE_DIR)/swiftformat.stamp",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "cd BuildTools\nSDKROOT=macosx\n\"${PODS_ROOT}/SwiftFormat/CommandLineTool/swiftformat\" \"$SRCROOT\"\n\n";
-		};
-		34F64A686E8F56076DE5020A /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Unbound-UnitTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		78DF033F809008C6B9B5C01B /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Unbound-Unbound Trial-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		996D63A47B749994E66D20C1 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Unbound-Unbound Trial/Pods-Unbound-Unbound Trial-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/MASPreferences/MASPreferences.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MASPreferences.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Unbound-Unbound Trial/Pods-Unbound-Unbound Trial-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		AC5646B920F573802CFD70B8 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Unbound/Pods-Unbound-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/MASPreferences/MASPreferences.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MASPreferences.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Unbound/Pods-Unbound-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		BECA23346C5A3BB828EA9741 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Unbound-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
+				shellScript = "swift run -c release --package-path BuildTools swiftformat \"$SRCROOT\"\ntouch \"$SCRIPT_OUTPUT_FILE_0\"\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -2241,15 +2101,15 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 10.15;
 				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OBJC_BRIDGING_HEADER = "UnboundApp/Supporting Files/Unbound-Bridging-Header.h";
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 4.0;
 			};
 			name = Release;
 		};
 		1DB2F869167ABE87008AC0F7 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8B5A3111AE5117F32775D55D /* Pods-Unbound.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -2267,7 +2127,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Mac Developer";
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 20;
-				DEVELOPMENT_TEAM = GCQM9R5G83;
+				DEVELOPMENT_TEAM = 8Q693ZG5RN;
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -2303,7 +2163,6 @@
 		};
 		1DB2F86A167ABE87008AC0F7 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4F4FEEE6E8C3DAB1C0EF95A1 /* Pods-Unbound.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -2321,7 +2180,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Mac Developer";
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 20;
-				DEVELOPMENT_TEAM = GCQM9R5G83;
+				DEVELOPMENT_TEAM = 8Q693ZG5RN;
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -2357,7 +2216,6 @@
 		};
 		2FD70AB325A2586A0056ED5E /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 99DCCCA8854049D5E0C2D794 /* Pods-Unbound-UnitTests.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -2381,7 +2239,11 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				INFOPLIST_FILE = UnitTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = net.conversioninsights.UnitTests;
@@ -2393,7 +2255,6 @@
 		};
 		2FD70AB425A2586A0056ED5E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = DAE0F9C6121382AA3DE69A17 /* Pods-Unbound-UnitTests.release.xcconfig */;
 			buildSettings = {
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -2415,7 +2276,11 @@
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				INFOPLIST_FILE = UnitTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = net.conversioninsights.UnitTests;
@@ -2426,7 +2291,6 @@
 		};
 		8C28611917308566009A0B35 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F52076581B6BC5F6794BBD97 /* Pods-Unbound-Unbound Trial.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -2452,7 +2316,10 @@
 					"TRIAL=1",
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/UnboundApp/Supporting Files/UnboundApp-Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/UnboundApp/Leap\"/**",
@@ -2480,14 +2347,12 @@
 				SDKROOT = macosx;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
-				USER_HEADER_SEARCH_PATHS = "\"${PROJECT_DIR}/Pods\"/**";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Debug;
 		};
 		8C28611A17308566009A0B35 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 85DD4423077FA45972947A61 /* Pods-Unbound-Unbound Trial.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -2513,7 +2378,10 @@
 					"TRIAL=1",
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/UnboundApp/Supporting Files/UnboundApp-Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"\"$(SRCROOT)/UnboundApp/Leap\"/**",
@@ -2540,7 +2408,6 @@
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
 				SWIFT_VERSION = 5.0;
-				USER_HEADER_SEARCH_PATHS = "\"${PROJECT_DIR}/Pods\"/**";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Release;
@@ -2585,6 +2452,32 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C428F4E2F1BEC3968E1BD71A /* XCLocalSwiftPackageReference "MASPreferences" */ = {
+			isa = XCLocalSwiftPackageReference;
+			path = Vendor/MASPreferences;
+			relativePath = Vendor/MASPreferences;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8951ECC75178836C6B3332EA /* MASPreferences */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C428F4E2F1BEC3968E1BD71A /* XCLocalSwiftPackageReference "MASPreferences" */;
+			productName = MASPreferences;
+		};
+		CCFCD7F6FE29CB9FDA2A8E73 /* MASPreferences */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C428F4E2F1BEC3968E1BD71A /* XCLocalSwiftPackageReference "MASPreferences" */;
+			productName = MASPreferences;
+		};
+		FA4B051BC1578E7CD647E824 /* MASPreferences */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C428F4E2F1BEC3968E1BD71A /* XCLocalSwiftPackageReference "MASPreferences" */;
+			productName = MASPreferences;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCVersionGroup section */
 		458AD488AB617F0797FF5049 /* PIXDataModel.xcdatamodeld */ = {
